@@ -1,0 +1,64 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class ESPChams : MonoBehaviour
+{
+    public bool espEnabled = false;
+    public bool chamsEnabled = false;
+
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            espEnabled = !espEnabled;
+        }
+
+        if (Input.GetKeyDown(KeyCode.C))
+        {
+            chamsEnabled = !chamsEnabled;
+        }
+
+        if (espEnabled)
+        {
+            EnableESP();
+        }
+        else
+        {
+            DisableESP();
+        }
+
+        if (chamsEnabled)
+        {
+            EnableChams();
+        }
+        else
+        {
+            DisableChams();
+        }
+    }
+
+    void EnableESP()
+    {
+        // Logic to enable ESP
+        Debug.Log("ESP Enabled");
+    }
+
+    void DisableESP()
+    {
+        // Logic to disable ESP
+        Debug.Log("ESP Disabled");
+    }
+
+    void EnableChams()
+    {
+        // Logic to enable chams
+        Debug.Log("Chams Enabled");
+    }
+
+    void DisableChams()
+    {
+        // Logic to disable chams
+        Debug.Log("Chams Disabled");
+    }
+}

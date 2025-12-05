@@ -1,0 +1,10 @@
+$
+// Initialize ImGui
+ImGui::CreateContext();
+
+// Choose a rendering backend (e.g., OpenGL)
+ImGui_ImplOpenGL3_Init();
+
+// Create a window
+GLFWwindow* window = glfwCreateWindow(1280, 720, "ImGui App", NULL, NULL);
+$

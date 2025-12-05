@@ -1,0 +1,12 @@
+public static class ESPChamsWrapper
+{
+    public static void ToggleESP(bool enable)
+    {
+        ESPChams.instance.espEnabled = enable;
+    }
+
+    public static void ToggleChams(bool enable)
+    {
+        ESPChams.instance.chamsEnabled = enable;
+    }
+}

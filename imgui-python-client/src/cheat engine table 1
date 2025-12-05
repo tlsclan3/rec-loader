@@ -1,0 +1,5 @@
+[UnmanagedFunctionPointer(CallingConvention.StdCall)]
+public delegate void ToggleESPDelegate(bool enable);
+
+[UnmanagedFunctionPointer(CallingConvention.StdCall)]
+public delegate void ToggleChamsDelegate(bool enable);

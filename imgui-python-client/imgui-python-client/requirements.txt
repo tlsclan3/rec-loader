@@ -1,0 +1,4 @@
+imgui[full]
+PyOpenGL
+numpy
+requests

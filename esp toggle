@@ -1,0 +1,23 @@
+void Update()
+{
+    espEnabled = espToggle.isOn;
+    chamsEnabled = chamsToggle.isOn;
+
+    if (espEnabled)
+    {
+        EnableESP();
+    }
+    else
+    {
+        DisableESP();
+    }
+
+    if (chamsEnabled)
+    {
+        EnableChams();
+    }
+    else
+    {
+        DisableChams();
+    }
+}
